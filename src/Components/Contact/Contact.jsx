@@ -12,39 +12,39 @@ import white_arrow from '../../assets/white-arrow.png'
 const Contact = () => {
 
     const [result, setResult] = useState("");
-const onSubmit = async (event) => {
-    event.preventDefault();
+    const onSubmit = async (event) => {
+        event.preventDefault();
 
-    try {
-       setResult("Sending message...") // Optional loading message
+        try {
+            setResult("Sending message...") // Optional loading message
 
-        const formData = new FormData(event.target);
-        formData.append("access_key", apiKey);
+            const formData = new FormData(event.target);
+            formData.append("access_key", apiKey);
 
-        const response = await fetch("https://api.web3forms.com/submit", {
-            method: "POST",
-            body: formData
-        });
+            const response = await fetch("https://api.web3forms.com/submit", {
+                method: "POST",
+                body: formData
+            });
 
-        // Check if HTTP response is OK
-        if (!response.ok) {
-            throw new Error(`HTTP error! Status: ${response.status}`);
+            // Check if HTTP response is OK
+            if (!response.ok) {
+                throw new Error(`HTTP error! Status: ${response.status}`);
+            }
+
+            const data = await response.json();
+
+            if (data.success) {
+                setResult("Message sent successfully! We will contact you soon.");
+                event.target.reset(); // Optional: reset form
+            } else {
+                setResult(data.message || "Something went wrong ❌");
+            }
+
+        } catch (error) {
+            console.error("Submission error:", error);
+            setResult("Network error. Please try again.");
         }
-
-        const data = await response.json();
-
-        if (data.success) {
-            setResult("Success! ✅");
-            event.target.reset(); // Optional: reset form
-        } else {
-            setResult(data.message || "Something went wrong ❌");
-        }
-
-    } catch (error) {
-        console.error("Submission error:", error);
-        setResult("Network error. Please try again.");
-    }
-};
+    };
 
     return (
         <div className='contact'>

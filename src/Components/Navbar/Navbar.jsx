@@ -10,15 +10,21 @@ const Navbar = () => {
   const [sticky, setSticky] = useState(false);
 
   useEffect(() => {
-    window.addEventListener('scroll', () => {
-      window.scrollY > 50 ? setSticky(true) : setSticky(false);
-    })
+    const handleScroll = () => {
+      setSticky(window.scrollY > 50);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
   }, []);
 
   const [mobileMenu, setMobileMenu] = useState(false)
 
   const toggleMenu = () => {
-    mobileMenu ? setMobileMenu(false) : setMobileMenu(true)
+    setMobileMenu(!mobileMenu)
   }
 
   return (
