@@ -19,7 +19,8 @@ Add a screenshot of your project here.
 
 Example:
 
-(./preview.png)
+
+./preview.png
 
 ---
 
