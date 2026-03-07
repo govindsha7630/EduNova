@@ -1,16 +1,173 @@
-# React + Vite
+# 🎓 EduNova Campus
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+EduNova Campus is a modern and responsive university website built with React and Vite.
+The project demonstrates a clean UI design, smooth scrolling navigation, and a working contact form that sends messages using Web3Forms.
 
-Currently, two official plugins are available:
+The goal of this project is to practice building a real-world responsive landing page for an educational institution.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🌐 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 https://edunova-campus.netlify.app/
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📸 Preview
+
+Add a screenshot of your project here.
+
+Example:
+
+(./preview.png)
+
+---
+
+## ✨ Features
+
+* Responsive modern UI
+* Sticky navigation bar
+* Smooth scrolling navigation
+* Mobile-friendly menu
+* Interactive campus gallery
+* Testimonials section
+* Contact form with API integration
+* Video popup player
+* Deployed online
+
+---
+
+## 🛠 Tech Stack
+
+Frontend
+
+* React
+* Vite
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+
+Libraries
+
+* react-scroll
+
+Form Service
+
+* Web3Forms API
+
+Deployment
+
+* Netlify
+
+---
+
+## 📂 Project Structure
+
+```
+edunova-campus
+│
+├── public
+│   ├── favicon.ico
+│   ├── favicon.svg
+│   └── site.webmanifest
+│
+├── src
+│   ├── assets
+│   ├── Components
+│   │   ├── Navbar
+│   │   ├── Hero
+│   │   ├── Programs
+│   │   ├── About
+│   │   ├── Campus
+│   │   ├── Testimonials
+│   │   ├── Contact
+│   │   ├── Footer
+│   │   └── VideoPlayer
+│   │
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```
+git clone https://github.com/your-username/edunova-campus.git
+```
+
+Go to the project folder
+
+```
+cd edunova-campus
+```
+
+Install dependencies
+
+```
+npm install
+```
+
+Run development server
+
+```
+npm run dev
+```
+
+---
+
+## 📦 Build for Production
+
+```
+npm run build
+```
+
+Preview production build
+
+```
+npm run preview
+```
+
+---
+
+## 📧 Contact Form
+
+The contact form is integrated using Web3Forms API.
+
+Messages submitted through the form are sent directly without requiring a backend server.
+
+---
+
+## 🎯 What I Learned
+
+* Building reusable React components
+* Managing UI state with React hooks
+* Creating responsive layouts
+* Integrating third-party APIs
+* Deploying projects to Netlify
+
+---
+
+## 🚀 Future Improvements
+
+* Add backend authentication
+* Add course enrollment system
+* Add admin dashboard
+* Improve animations and UI interactions
+
+---
+
+## 👨‍💻 Author
+
+Govind Kumar
+Aspiring Frontend Developer passionate about building modern web applications.
+
+---
+
+⭐ If you like this project, consider giving it a star.
