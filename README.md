@@ -19,8 +19,10 @@ Add a screenshot of your project here.
 
 Example:
 
-
-./preview.png
+<p align="center">
+  <img src="./preview.png" width="800" style="border-radius:20px; box-shadow:0 8px 20px rgba(0,0,0,0.2);"/>
+</p>
+<p align="center">
 
 ---
 
